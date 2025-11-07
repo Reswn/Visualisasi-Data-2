@@ -1,0 +1,139 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #3b82f6;
+    --accent2: #a855f7;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  
+  .container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  
+  h1 {
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  
+  .desc {
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 25px;
+  }
+  
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+  
+  .controls label {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  
+  .controls select,
+  .controls input,
+  .controls button {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    background: #334155;
+    color: var(--text);
+  }
+  
+  .controls button {
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .controls button:hover {
+    transform: scale(1.05);
+  }
+  
+  .chart-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .chart-small {
+    flex: 1 1 48%;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+  
+  .chart-small canvas {
+    width: 100%;
+    height: 360px;
+  }
+  
+  .chart-wrap {
+    margin-top: 30px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+  
+  .chart-wrap canvas {
+    width: 100%;
+    height: 420px;
+  }
+  
+  .summary {
+    margin-top: 40px;
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+  }
+  
+  .summary h2 {
+    color: var(--accent);
+    text-align: center;
+  }
+  
+  .summary p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+  
+  /* 📱 Responsif */
+  @media (max-width: 768px) {
+    .container {
+      margin: 10px;
+      padding: 20px;
+    }
+    .chart-row {
+      flex-direction: column;
+    }
+    .chart-small {
+      flex: 1 1 100%;
+    }
+  }
+  

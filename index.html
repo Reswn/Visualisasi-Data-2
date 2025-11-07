@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Berita Hoaks Indonesia</title>
+
+    <!-- Chart.js & Papa Parse -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📰 Dashboard Analisis Berita Hoaks Indonesia</h1>
+      <p class="desc">
+        Berdasarkan data <b>Komdigi</b>, dashboard ini menampilkan distribusi
+        kategori, topik, dan tren waktu berita hoaks di Indonesia.
+      </p>
+
+      <!-- 🔍 FILTER CONTROL -->
+      <div class="controls">
+        <label for="yearSelect">Tahun:</label>
+        <select id="yearSelect"></select>
+
+        <label for="topSelect">Tampilkan Top:</label>
+        <input type="number" id="topSelect" value="10" min="5" max="20" />
+
+        <button id="applyBtn">Terapkan</button>
+      </div>
+
+      <!-- CHARTS -->
+      <div class="chart-row">
+        <div class="chart-small">
+          <canvas id="chartKategori"></canvas>
+        </div>
+
+        <div class="chart-small">
+          <canvas id="chartTopik"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="chartTrend"></canvas>
+      </div>
+
+      <section class="summary">
+        <h2>Kesimpulan</h2>
+        <p>
+          Kategori dan topik hoaks di Indonesia menunjukkan pola tertentu, dengan
+          peningkatan pada momen politik atau sosial besar. Waspadai berita yang
+          belum terverifikasi sebelum menyebarkannya.
+        </p>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
